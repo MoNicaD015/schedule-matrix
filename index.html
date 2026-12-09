@@ -100,6 +100,9 @@
     }
     for (var j = 0; j < views.length; j++) {
       views[j].classList.toggle('active', views[j].id === name);
+      if (views[j].id === name && name === 'v-all') {
+        views[j].scrollLeft = views[j].scrollWidth;
+      }
     }
   }
   for (var k = 0; k < tabs.length; k++) {
